@@ -4,7 +4,7 @@ Welcome to my GitHub profile!
 I'm a passionate Full‑Stack Software Developer and AI‑oriented engineer focused on building well‑structured, scalable applications, and exploring integrations between backend systems, automation, and intelligent workflows.  
 My work blends clean code, practical problem solving, and continuous learning.
 
-🌐 Portfolio & personal site: https://lordeassan.github.io/ :contentReference[oaicite:1]{index=1}
+🌐 Portfolio & personal site: https://lordeassan.github.io/ 
 
 ---
 
