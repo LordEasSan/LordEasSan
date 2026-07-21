@@ -44,7 +44,7 @@ Below are some of the repositories I’ve developed or contributed to, showcasin
 
 📍 Based in Perugia, Umbria, Italy  
 🔗 Portfolio & blog: https://lordeassan.github.io/ 
-📧 Professional email: alessandro.bragetti17@gmail.com
+📧 Professional email: alessandro.bragetti17[at]gmail.com
 🔗 LinkedIn: (https://www.linkedin.com/in/alessandro-bragetti-a60447211/)
 
 ---
